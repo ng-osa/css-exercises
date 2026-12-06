@@ -1,1 +1,20 @@
 /* Add CSS Styling */
+.cool {
+    background-color: rgb(238, 115, 115);
+    font-family: Verdana, "DejaVu Sans", sans-serif;
+}
+
+#big {
+    color: blue;
+    font-size: 36px;
+}
+
+.cooler {
+    font-size: 24px;
+}
+
+#bold {
+    background-color: lightgreen;
+    font-size: 24px;
+    font-weight: bold;
+}
